@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://rig.edu.bt/product/sitemap.xml
